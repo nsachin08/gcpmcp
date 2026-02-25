@@ -1,0 +1,13 @@
+{
+    "servers": {
+        "gcp-infra-dev": {
+            "command": "",
+            "args": ["-m", "src.server"],
+            "cwd" : "",
+            "env": {
+                "GCP_PROJECT_ID" : "",
+                "GCP_SERVICE_ACCOUNT_KEY" : ""
+            }
+        }
+    }
+}
